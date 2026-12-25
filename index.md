@@ -4,7 +4,7 @@ title: "Procesné mapy: čo appka zatiaľ vie"
 
 # Procesné mapy: čo appka zatiaľ vie
 
-Stav k 2. 11. 2026 o 5:38.
+Stav k 25. 12. 2026 o 18:23.
 
 Procesné mapy je webová aplikácia, ktorá z popisu procesu urobí procesnú mapu. Dnes vie z vloženého textu, textového súboru, dokumentu vo Worde, PDF alebo prepisu stretnutia z Teams či Zoomu nakresliť prehľadovú mapu s krokmi rozdelenými podľa rolí, ktorýkoľvek krok rozpísať na detailnú mapu a mapu ručne opraviť. Hotovú mapu môžeš poslať odkazom niekomu, kto nemá účet, alebo si ju stiahnuť ako obrázok či PDF. Je zadarmo, s limitom 15 analýz mesačne na účet.
 
@@ -35,7 +35,9 @@ Nová mapa vzniká z textu, ktorý vložíš alebo napíšeš. Môže to byť aj
 
 - Text má 30 až 50 000 znakov, počítadlo pod poľom ukazuje, koľko sa ešte zmestí. Dlhší text sa do poľa dostane celý: počítadlo zčervenie, pod ním je hláška, koľko znakov text má a o koľko ho treba skrátiť, a „Uložiť“ ho pustí až po skrátení. Text nad 200 000 znakov sa do poľa nedostane. Pole sa prispôsobí oknu a potiahnutím za roh sa dá zväčšiť.
 - Názov je nepovinný, najviac 30 znakov. Bez názvu mapu pomenuje AI pri analýze.
-- Zoznam „Moje mapy“ ukazuje názov, dátum, čas a stav každej mapy, najnovšie hore. Kým nemáš žiadnu mapu, stránka ukáže znudené oranžové rozhodnutie a tlačidlo „Dať mu prácu“, ktoré vedie na novú mapu. Tlačidlo „Upraviť“ pri mape otvorí jej detail a až tam si vyberieš, či chceš upraviť text mapy, alebo samotnú mapu.
+- Zoznam „Moje mapy“ ukazuje názov, stav a čas poslednej zmeny každej mapy. Hore je mapa, na ktorej sa naposledy pracovalo. Zdieľanie sa za zmenu neráta. Kým nemáš žiadnu mapu, stránka ukáže znudené oranžové rozhodnutie a tlačidlo „Dať mu prácu“, ktoré vedie na novú mapu. Tlačidlo „Upraviť“ pri mape otvorí jej detail a až tam si vyberieš, či chceš upraviť text mapy, alebo samotnú mapu.
+- Nad zoznamom je hľadanie podľa názvu, ktoré zoznam zužuje už počas písania. Na veľkých písmenách, dĺžňoch, poradí ani tvare slov nezáleží: „faktúra“ nájde aj „Schvaľovanie faktúr“. V krokoch ani v texte mapy sa nehľadá.
+- Vedľa hľadania si vyberieš, či chceš vidieť všetky mapy, len tie, čo čakajú na analýzu, alebo len analyzované. Po návrate z mapy ostane zoznam zúžený, pri novom otvorení je celý.
 - Text aj názov sa dajú kedykoľvek upraviť.
 - Mapu môžeš natrvalo zmazať aj s textom, po potvrdení.
 - Jeden účet môže mať najviac 200 máp.
@@ -57,6 +59,10 @@ Rovnakým tlačidlom nahráš aj prepis stretnutia z Teams alebo zo Zoomu (.vtt)
 - Mená v prepise ostanú, kým ich sám neprepíšeš na role. AI zatiaľ číta prepis rovnako ako popis postupu.
 
 ![Moje mapy: jedna analyzovaná a jedna čakajúca na analýzu](obrazky/moje-mapy.png)
+
+![Moje mapy zúžené hľadaním: slovo „nákupy“ našlo mapu „Nákup tovaru“](obrazky/filtre-mapy.png)
+
+![Hľadanie a výber stavu na mobile](obrazky/filtre-mapy-mobil.png)
 
 ![Nová mapa: pole na popis procesu s tlačidlom „Nahrať dokument“, prepínačom „Je to prepis stretnutia“ a radami, čo má text povedať](obrazky/nova-mapa.png)
 
