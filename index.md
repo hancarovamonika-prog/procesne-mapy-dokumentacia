@@ -4,7 +4,7 @@ title: "Procesné mapy: čo appka zatiaľ vie"
 
 # Procesné mapy: čo appka zatiaľ vie
 
-Stav k 25. 12. 2026 o 18:23.
+Stav k 26. 12. 2026 o 15:10.
 
 Procesné mapy je webová aplikácia, ktorá z popisu procesu urobí procesnú mapu. Dnes vie z vloženého textu, textového súboru, dokumentu vo Worde, PDF alebo prepisu stretnutia z Teams či Zoomu nakresliť prehľadovú mapu s krokmi rozdelenými podľa rolí, ktorýkoľvek krok rozpísať na detailnú mapu a mapu ručne opraviť. Hotovú mapu môžeš poslať odkazom niekomu, kto nemá účet, alebo si ju stiahnuť ako obrázok či PDF. Je zadarmo, s limitom 15 analýz mesačne na účet.
 
@@ -15,6 +15,8 @@ Prihlasuje sa odkazom v e-maile, bez hesla. Každý vidí len svoje mapy, kým i
 Prihlási sa ktokoľvek s akoukoľvek e-mailovou adresou, bez pozvánky a bez hesla.
 
 - Na úvodnej stránke zadáš e-mail a príde ti prihlasovací odkaz. Po jeho otvorení klikneš ešte na „Prihlásiť sa“, aby ho nespotrebovala automatická kontrola e-mailu. Nový odkaz si môžeš vypýtať najskôr o minútu.
+- Pri žiadosti o odkaz sa na pozadí overí, že nie si robot. Bežne o tom ani nevieš, políčko na potvrdenie sa ukáže len tomu, kto sa overeniu nezdá. Keď overenie nevyjde, odkaz neodíde, aplikácia poradí, čo skúsiť, a môžeš to hneď skúsiť znova bez prepisovania e-mailu.
+- Overenie robí Cloudflare, ktorý pritom spracuje technické údaje o tvojom prehliadači. Pod formulárom je o tom veta s odkazom na jeho zásady.
 - Keď je odkaz použitý alebo vypršal, aplikácia povie „Odkaz už neplatí“ a ponúkne poslanie nového.
 - Na tom istom zariadení ostaneš prihlásený až 30 dní.
 - Na stránke „Môj účet“ vidíš svoj e-mail, môžeš si zadať nepovinné meno (uložené meno zmeníš cez „Upraviť“), nahrať si fotku, odhlásiť sa alebo si účet natrvalo zrušiť. Zrušenie zmaže všetky tvoje mapy a dáta.
